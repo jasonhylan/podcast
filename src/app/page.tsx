@@ -10,8 +10,8 @@ export default function Home() {
             src="/logo.svg"
             alt="The Divorce Attorney's Edge"
             width={200}
-            height={50}
-            className="h-10 w-auto"
+            height={63}
+            className="h-12 w-auto"
           />
           <div className="hidden md:flex items-center gap-8">
             <a href="#about" className="text-sm font-medium text-[var(--muted)] hover:text-[var(--primary)] transition-colors">About</a>
